@@ -15,7 +15,7 @@
 | Prototype Branch (`Rosuav/cpython`) | https://github.com/Rosuav/cpython/tree/assignment-expressions | 2026-12-02 | Early reference implementation branch linked in PEP 572 (Part 3) |
 | `python-dev` Discussion Thread | https://mail.python.org/pipermail/python-dev/2018-July/154557.html | 2026-12-02 | Core developer mailing-list discussion thread linked in PEP 572 (Part 3) |
 | PEP 572 BDFL Resolution Email | https://mail.python.org/pipermail/python-dev/2018-July/154601.html | 2026-12-02 | Official BDFL acceptance pronouncement from PEP 572's `Resolution:` header (Part 3) |
-| CPython Issue bpo-34604 (#78785) | https://github.com/python/cpython/issues/78785 | 2026-12-02 | Migrated bpo-34604 issue tracking PEP 572 implementation in CPython 3.8 (Part 3) |
-| CPython PR #9165 | https://github.com/python/cpython/pull/9165 | 2026-12-02 | Implementation pull request for PEP 572 in CPython (Part 3) |
+| CPython Issue bpo-35224 | https://bugs.python.org/issue35224 | 2026-12-02 | Official CPython tracker issue for implementing PEP 572 in Python 3.8 (Part 3) |
+| PEP 572 Final Status PR (#2870) | https://github.com/python/peps/pull/2870 | 2026-12-02 | Pull request advancing PEP 572 status to Final in `python/peps` (Part 3) |
 | Python 3.8.0 Release Page | https://www.python.org/downloads/release/python-380/ | 2026-12-02 | Official release notes confirming public release of Python 3.8.0 (Part 3) |
 | What's New in Python 3.8 | https://docs.python.org/3/whatsnew/3.8.html#assignment-expressions | 2026-12-02 | Official user documentation for assignment expressions (`:=`) in Python 3.8 (Part 3) |
