@@ -19,8 +19,8 @@ See the full four-part analysis in [`docs/report.md`](docs/report.md).
 ## Toolchain
 
 Tested on **Debian 12 (bookworm)** (`python:3.12-slim` container) with:
-- **Python:** `3.12.x` (standard library only for analysis execution)
-- **Git:** `2.39+`
+- **Python:** `3.12.13` (standard library only for analysis execution)
+- **Git:** `2.39.5`
 - **Ruff:** `0.11.2` (pinned in `requirements-dev.txt` and `pyproject.toml`)
 
 ## How to Run from a Fresh Clone
