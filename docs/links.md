@@ -13,7 +13,7 @@
 | `python-ideas` Archive (Feb 2018) | https://mail.python.org/pipermail/python-ideas/2018-February/048998.html | 2026-12-02 | Initial public mailing-list thread proposing assignment expressions (Part 3) |
 | `python-ideas` Archive (Mar 2018) | https://mail.python.org/pipermail/python-ideas/2018-March/049409.html | 2026-12-02 | Follow-up `python-ideas` discussion thread referenced in PEP 572 (Part 3) |
 | Prototype Branch (`Rosuav/cpython`) | https://github.com/Rosuav/cpython/tree/assignment-expressions | 2026-12-02 | Early reference implementation branch linked in PEP 572 (Part 3) |
-| `python-dev` Discussion Thread | https://mail.python.org/archives/list/python-dev@python.org/thread/FXVSYCTQOTT7JCFACKPGPXKULBCGEPQY/ | 2026-12-02 | Core developer mailing-list discussion thread linked in PEP 572 (Part 3) |
+| `python-dev` Discussion Thread | https://mail.python.org/pipermail/python-dev/2018-July/154557.html | 2026-12-02 | Core developer mailing-list discussion thread linked in PEP 572 (Part 3) |
 | PEP 572 BDFL Resolution Email | https://mail.python.org/pipermail/python-dev/2018-July/154601.html | 2026-12-02 | Official BDFL acceptance pronouncement from PEP 572's `Resolution:` header (Part 3) |
 | CPython Issue bpo-34604 (#78785) | https://github.com/python/cpython/issues/78785 | 2026-12-02 | Migrated bpo-34604 issue tracking PEP 572 implementation in CPython 3.8 (Part 3) |
 | CPython PR #9165 | https://github.com/python/cpython/pull/9165 | 2026-12-02 | Implementation pull request for PEP 572 in CPython (Part 3) |
