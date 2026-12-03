@@ -13,7 +13,7 @@ See the full four-part analysis in [`docs/report.md`](docs/report.md).
 
 ## Pinned Snapshot
 
-- **Studied repository:** `[https://github.com/python/peps](https://github.com/python/peps)`
+- **Studied repository:** [python/peps](https://github.com/python/peps)
 - **Pinned commit hash:** `11c90dd248b4d144a8ded297c40d14685087730f`
 
 ## Toolchain
@@ -28,7 +28,7 @@ Tested on **Debian 12 (bookworm)** (`python:3.12-slim` container) with:
 All commands run from the repository root as an unprivileged user and write only inside `data/` (ignored by `.gitignore`):
 
 ```bash
-git clone [https://github.com/jennywitzke/ad-hw1-python-peps.git](https://github.com/jennywitzke/ad-hw1-python-peps.git)
+git clone https://github.com/jennywitzke/ad-hw1-python-peps.git
 cd ad-hw1-python-peps
 
 # 1. Clone python/peps into data/peps (if not already present) and run the analysis
