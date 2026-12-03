@@ -11,7 +11,7 @@
 | Python Developer's Guide | https://devguide.python.org/ | 2026-12-02 | Official guide to core developer roles, triage, and CPython contribution workflow (Part 1) |
 | Discuss Python (Official Forum) | https://discuss.python.org/ | 2026-12-02 | Primary venue for contemporary PEP Ideas and PEPs discussions (Part 1) |
 | `python-ideas` Archive (Feb 2018) | https://mail.python.org/pipermail/python-ideas/2018-February/048998.html | 2026-12-02 | Early `python-ideas` thread on temporary variables in comprehensions preceding PEP 572 (Part 3) |
-| `python-ideas` Archive (Mar 2018) | https://mail.python.org/pipermail/python-ideas/2018-March/049409.html | 2026-12-02 | Follow-up `python-ideas` discussion thread referenced in PEP 572 (Part 3) |
+| `python-ideas` Archive (Mar 2018) | https://mail.python.org/pipermail/python-ideas/2018-March/049409.html | 2026-12-02 | Guido van Rossum's reply in the March 2018 `PEP 572 version 2` thread on `python-ideas` (Part 3) |
 | Prototype Branch (`Rosuav/cpython`) | https://github.com/Rosuav/cpython/tree/assignment-expressions | 2026-12-02 | Early reference implementation branch linked in PEP 572 (Part 3) |
 | `python-dev` Discussion Thread | https://mail.python.org/pipermail/python-dev/2018-July/154557.html | 2026-12-02 | Core developer mailing-list discussion thread linked in PEP 572 (Part 3) |
 | PEP 572 BDFL Resolution Email | https://mail.python.org/pipermail/python-dev/2018-July/154601.html | 2026-12-02 | Official BDFL acceptance pronouncement from PEP 572's `Resolution:` header (Part 3) |
